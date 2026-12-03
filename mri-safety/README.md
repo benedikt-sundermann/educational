@@ -1,6 +1,6 @@
 # MRI Safety -- Selected Physical Principles
 
-This repository primarily serves to host the interactive MRI safety educational website via GitHub Pages.
+This repository folder primarily serves to host the interactive MRI safety educational website via GitHub Pages.
 
 **Website:** https://benedikt-sundermann.github.io/educational/mri-safety/
 
