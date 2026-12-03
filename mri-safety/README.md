@@ -2,7 +2,7 @@
 
 This repository primarily serves to host the interactive MRI safety educational website via GitHub Pages.
 
-**Website:** https://benedikt-sundermann.github.io/mri-safety/
+**Website:** https://benedikt-sundermann.github.io/educational/mri-safety/
 
 ## Development and disclaimer
 
