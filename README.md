@@ -10,10 +10,10 @@ Individual applications are governed by the licensing terms and disclaimers spec
 
 
 Links to third-party browser-based MRI education tools with a technical focus (non-exhaustive list):
-**https://dangallichan.github.io/teaching-aids/simContrast.html**
-**https://kspace-explorer.streamlit.app**
-**https://mrisimlab.com/**
-**https://virtmri.keks.li**
-**https://mri.lucheestiy.com/**
+**https://dangallichan.github.io/teaching-aids/simContrast.html**. 
+**https://kspace-explorer.streamlit.app**. 
+**https://mrisimlab.com/**. 
+**https://virtmri.keks.li**. 
+**https://mri.lucheestiy.com/**. 
 **https://www.drcmr.dk/BlochSimulator/**
 
