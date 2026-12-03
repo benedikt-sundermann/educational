@@ -1,0 +1,10 @@
+# Licensing scope
+
+Copyright © 2026 Benedikt Sundermann.
+
+This is a split licence, not a choice of licences for the whole application.
+
+- **BSD-3-Clause:** only the JavaScript between BEGIN SIMULATION ENGINE and END SIMULATION ENGINE in index.html, including constants, numerical models, geometric accessibility, field tracing and contour extraction. The full BSD notice is embedded in the HTML and in LICENSE-CODE.txt.
+- **CC-BY-NC-4.0:** all remaining original frontend material in index.html, including markup, CSS, UI logic, module definitions, educational text, translations, diagrams, rendering, and integration and test code; also README.md. See LICENSE-CONTENT.txt.
+
+The licences apply to the respective copyrightable material to the extent rights are held. Scientific facts, equations and third-party references are not claimed as proprietary. Commercial reuse of the BSD engine is permitted under its terms; reuse of the complete frontend must also comply with CC BY-NC 4.0 or obtain separate permission. Neither licence implies clinical endorsement.

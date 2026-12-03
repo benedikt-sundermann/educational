@@ -1,0 +1,5 @@
+Copyright © 2026 Benedikt Sundermann
+
+Frontend: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
+Official licence and legal text: https://creativecommons.org/licenses/by-nc/4.0/legalcode.en
+Licence summary: https://creativecommons.org/licenses/by-nc/4.0/
